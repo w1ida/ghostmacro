@@ -86,7 +86,7 @@ Short version: spec-driven development with Kiro (`.kiro/specs/ghostmacro-v1/` �
 
 ## ⚠️ Status
 
-Phases 3–4 done. 68/68 tests passing. Crew-style batch reports in `crew/`. Live demo: https://ghostmacro-6pq129pfm-vieta.vercel.app. Remaining: demo video, bonus blog, social post, final Devpost submission (deadline Dec 5, 2026 06:00 SGT).
+Phases 3–4 done. 68/68 tests passing. Crew-style batch reports in `crew/`. Live demo: https://ghostmacro-6pq129pfm-vieta.vercel.app. Submitted to Kiroween 2026 on 2026-11-15 (Devpost, editable until Dec 5, 2026 06:00 SGT). Demo video: https://www.youtube.com/watch?v=vZnBc8AraqY.
 
 ## License
 
